@@ -1,0 +1,40 @@
+{
+  "service": "Contact Customer Service",
+  "placeholderRegBtn": "Please enter your email or mobile phone",
+  "header": {
+    "headerLinkl": "Home",
+    "headerLink2": "About",
+    "headerLink3": "Emoji to text",
+    "headerLink4": "AI Image Generator",
+    "headerLink5": "Image Edit",
+    "headerLink6": "Image Analysis",
+    "headerLink7": "Comparison",
+    "headerLink8": "Shop",
+
+    "changePassword": "Change Password",
+    "logout": "Logout",
+    "login": "Login"
+  },
+  "about": {
+    "title": "ABOUT VGENAI!",
+    "content": "Welcome to VGenAI, where words come to life through visuals! Our platform transforms text into stunning images, offering a seamless creative outlet for expressing ideas. With customizable designs, diverse styles, and easy sharing options, VGenAI empowers users across various domains to effortlessly create and share visually captivating content. Whether you're a content creator, marketer, educator, or simply someone who appreciates creativity, join us and unlock the power of visual storytelling today!"
+  },
+  "burner": {
+    "title": "VGenAI",
+    "subtitle": "AI Image Generator",
+    "description": "Transform your thoughts into visual masterpieces. Utilize the power of artificial intelligence to effortlessly create stunning images. Customize styles, colors, and elements to bring your vision to life. Ideal for creators, marketers, and educators. Elevate your visual storytelling effortlessly!",
+    "button": "Ai Image Generator"
+  },
+  "section": {
+    "toolTitle": "Generative AI Tool",
+    "toolDescription": "Introducing VGenAI's latest Generative AI Tool! Dive into a world of endless creative possibilities with our AI-powered feature. Whether you're a novice or a seasoned professional, our tool redefines creative expression, revolutionizing your creative process. Discover the future of creativity with VGenAI today!"
+  },
+  "imageportion": {
+    "title": "Generative AI",
+    "descriptiontitle": "AI Image Generator magic!",
+    "description": "Experience the magic of VGenAI's innovative Text-to-Image AI tool, revolutionizing the process of turning words into captivating visuals. Immerse yourself in a world of creativity and craft remarkable, AI-generated artwork that will captivate and inspire your audience. Join us on a journey of artistic discovery with VGenAI's cutting-edge technology today!"
+  },
+  "Footer": {
+    "title": "VGENAI Ltd © 2024"
+  }
+}
